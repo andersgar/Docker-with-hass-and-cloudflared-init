@@ -1,0 +1,7 @@
+tunnel: <UUID>
+credentials-file: /etc/cloudflared/<UUID>.json
+
+ingress:
+  - hostname: hass.dittdomene.no
+    service: http://localhost:8123
+  - service: http_status:404
